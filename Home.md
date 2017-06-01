@@ -1,3 +1,7 @@
+
+
+
+***
 ## PanoplyCMS Documentation
 
 PanoplyCMS is Open Source CMS based on Meteor Framework.
