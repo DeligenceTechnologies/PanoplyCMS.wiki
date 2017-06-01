@@ -5,3 +5,7 @@ Menu List:-
 
 Menu Items List:-
 {menu items image}
+
+
+Add Menu Item:-
+{add menu item image}
