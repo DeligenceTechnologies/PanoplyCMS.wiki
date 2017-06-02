@@ -1,5 +1,7 @@
 In this section, a user can check the position and also check the template format
 
-Template List:- {template list image}
+Template List:-
+![Template List](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Templates/Template-1.png)
 
-Template image:- {template image}
+Template image:-
+![Position in template](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Templates/Template-2.png)
