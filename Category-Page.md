@@ -6,6 +6,6 @@ We are showing a list of category, a user can see to types of list i.e. Active a
 ![Category List](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Category/category-2.png)
 
 **Add Category:-**
-A user can create a new category by giving name and number of article (how many articles will show in a row).
+A user can create a new category by giving name and number of articles (how many articles will show in a row).
 
 ![Add Category](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Category/category-1.png)
