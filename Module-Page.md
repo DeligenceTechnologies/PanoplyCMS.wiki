@@ -4,16 +4,18 @@ In this section, a user can add, edit and modules. There are three types of modu
 2. Menu Module
 3. Slider Module
 
-Add Modules:-
-{add modules}
+Type of Modules:-
+![Module Type](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-1.png)
 
+Module List:-
+![Module List](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-2.png)
 
 ### Html Block:-
 
 In Html Block, a user can provide HTML content and also assign to menu's item and assign position where that block will display. A user can also provide grid size.
 
 Add Html Block:-
-{add Html Block}
+![Add Html-Block Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-3.png)
 
 
 ### Menu Module:-
@@ -21,7 +23,7 @@ Add Html Block:-
 In Menu Module, a user can need to select menu from menu's list and also assign to menu's item and assign position where that block will display. A user can also provide grid size.
 
 Add menu module:-
-{add menu module}
+![Add Menu Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-4.png)
 
 
 ### Slider Module:-
@@ -29,4 +31,4 @@ Add menu module:-
 In Slider Module, a user can creates nth slides and also assign to menu's item and assign position where that block will display.
 
 Add slide module:-
-{add slide module}
+![Add Slider Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-5.png)
