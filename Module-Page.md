@@ -4,10 +4,11 @@ In this section, a user can add, edit and modules. There are three types of modu
 2. Menu Module
 3. Slider Module
 
-Type of Modules:-
+**Type of Modules:-**
 ![Module Type](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-1.png)
 
-Module List:-
+**Module List:-**
+We are showing a list of module, a user can see to types of list i.e. Active and Trash by selecting from Display dropdown. In an active list, the user can see only those modules which are in use. And in trash list, the user can see only those modules which are temporary deleted.
 ![Module List](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-2.png)
 
 ### Html Block:-
