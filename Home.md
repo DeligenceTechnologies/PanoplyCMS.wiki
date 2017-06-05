@@ -37,6 +37,6 @@ And also use some npm packages.
 
 ### More Details
 * [PanoplyCMS Tempalte](http://45.55.157.253/)
-* [Back End](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Back-End)
+* [Admin Panel](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Back-End)
 
 
