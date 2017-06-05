@@ -34,3 +34,11 @@ In Slider Module, a user can creates nth slides and also assign to menu's item a
 
 **Add slide module:-**
 ![Add Slider Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-5.png)
+
+
+
+### Other Topics:-
+* [Menu](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Menu-Page)
+* [Category](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Category-Page)
+* [Article](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Articles-Page)
+* [Template](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Template-Page)
