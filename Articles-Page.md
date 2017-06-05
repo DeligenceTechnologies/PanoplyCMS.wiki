@@ -12,3 +12,11 @@ A user can create a new article by storing text and an HTML as well.
 
 
 ![Add Article](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Article/article-1.png)
+
+
+
+### Other Topics:-
+* [Menu](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Menu-Page)
+* [Category](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Category-Page)
+* [Module](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Module-Page)
+* [Template](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Template-Page)
