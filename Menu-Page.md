@@ -12,6 +12,14 @@ We are showing a list of menu items, a user can see to types of list i.e. Active
 
 
 **Add Menu Item:-**
-A user can create a new menu item. Menu item contains title, description, target (i.e. menu item will open either on parent page or in new tab according to user selection), menu type (either category, article, module and external link), parent (i.e. user can create either parent menu item or sub menu item) and so on.
+A user can create a new menu item. Menu item contains title, description, target (i.e. menu item will open either on parent page or in new tab according to user selection), menu type (either category, article, module and external link), parent (i.e. user can create either parent menu item or submenu item) and so on.
 
 ![Add Menu Item](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Menus/menu-3.png)
+
+
+
+### Other Topics:-
+* [Category](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Category-Page)
+* [Article](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Articles-Page)
+* [Module](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Module-Page)
+* [Template](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Template-Page)
