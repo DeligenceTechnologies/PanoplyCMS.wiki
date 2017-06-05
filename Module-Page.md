@@ -8,14 +8,15 @@ In this section, a user can add, edit and modules. There are three types of modu
 ![Module Type](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-1.png)
 
 **Module List:-**
-We are showing a list of module, a user can see to types of list i.e. Active and Trash by selecting from Display dropdown. In an active list, the user can see only those modules which are in use. And in trash list, the user can see only those modules which are temporary deleted.
+We are showing a list of modules, a user can see to types of list i.e. Active and Trash by selecting from Display dropdown. In an active list, the user can see only those modules which are in use. And in trash list, the user can see only those modules which are temporary deleted.
 ![Module List](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-2.png)
 
 ### Html Block:-
 
 In Html Block, a user can provide HTML content and also assign to menu's item and assign position where that block will display. A user can also provide grid size.
 
-Add Html Block:-
+**Add Html Block:-**
+
 ![Add Html-Block Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-3.png)
 
 
@@ -23,7 +24,7 @@ Add Html Block:-
 
 In Menu Module, a user can need to select menu from menu's list and also assign to menu's item and assign position where that block will display. A user can also provide grid size.
 
-Add menu module:-
+**Add menu module:-**
 ![Add Menu Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-4.png)
 
 
@@ -31,5 +32,5 @@ Add menu module:-
 
 In Slider Module, a user can creates nth slides and also assign to menu's item and assign position where that block will display.
 
-Add slide module:-
+**Add slide module:-**
 ![Add Slider Module](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Modules/module-5.png)
