@@ -9,3 +9,12 @@ We are showing a list of category, a user can see to types of list i.e. Active a
 A user can create a new category by giving name and number of articles (how many articles will show in a row).
 
 ![Add Category](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Category/category-1.png)
+
+
+
+
+### Other Topics:-
+* [Menu](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Menu-Page)
+* [Article](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Articles-Page)
+* [Module](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Module-Page)
+* [Template](https://github.com/DeligenceTechnologies/PanoplyCMS/wiki/Template-Page)
