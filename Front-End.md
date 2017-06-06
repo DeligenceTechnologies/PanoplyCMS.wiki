@@ -71,11 +71,11 @@ We are showing articles in this view either with or without sidebar depends on u
 
 
 **3. Category View:-**
-We are showing category into place. First one is in the home page, we are showing latest 3 article in the list without sidebar in this category view.
+We are showing category into place. First one is on the home page, we are showing latest 3 article in the list without sidebar in this category view.
 ![category view 1](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Front-End/category-view01.png)
 
 
-The second one is on the blog page, we are showing all articles in list with the sidebar in this category view.
+The second one is on the blog page, we are showing all articles in the list with the sidebar in this category view.
 ![category view 2](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Front-End/category-view02.png)
 
 
@@ -85,6 +85,6 @@ This will show only when a site will either offline or in under maintenance.
 ![offline view](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Front-End/offline.png)
 
 
+### NOTE:- 
 
-
-If we have more than one module at same position then grid divided according to number of modules at same position (like if we have 3 module at utility position then the grid of 12 will divide in 4 for each module if all 3 modules are displayed on the same page)
+If we have more than one module at same position then grid divided according to number of modules at same position (like if we have 3 module at utility position then the grid of 12 will divide in 4 for each module if all 3 modules are displayed on the same page. And a user can also provide a class and grid length extenally from 'Advanced' section while add or edit module.
