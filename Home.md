@@ -18,7 +18,7 @@ PanoplyCMS is made by creating different atmosphereJS packages for different fun
 4. Html Block Module:- `deligencetechnologies:htmlblock`
 5. Slide Module:- `deligencetechnologies:slidermodule`
 6. Tags:- `deligencetechnologies:panoplycms-tag`
-7. Semple data:- `deligencetechnologies:sample-data`
+7. Sample data:- `deligencetechnologies:sample-data`
 
 And also use some npm packages.
 
