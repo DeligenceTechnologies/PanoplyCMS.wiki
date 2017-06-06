@@ -10,17 +10,6 @@ Backend : [http://45.55.157.253/admin](http://45.55.157.253/admin)
 
 Backend Login Details: Email: info@deligence.com, Password: Pass@123
 
-PanoplyCMS is made by creating different atmosphereJS packages for different functionality like:-
-
-1. Core functionality:- `deligencetechnologies:panoplycms-core`
-2. Template layout:- `deligencetechnologies:default-template`
-3. Menu Module:- `deligencetechnologies:menumodule`
-4. Html Block Module:- `deligencetechnologies:htmlblock`
-5. Slide Module:- `deligencetechnologies:slidermodule`
-6. Tags:- `deligencetechnologies:panoplycms-tag`
-7. Sample data:- `deligencetechnologies:sample-data`
-
-And also use some npm packages.
 
 
 ## Features
@@ -32,7 +21,7 @@ And also use some npm packages.
 - Dynamic Template
 - Menu Module that can load at any given position
 - HTML Blocks that can load at any given position
-
+- Slider Module that can load at any given position
 
 
 ### More Details
