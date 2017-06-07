@@ -1,4 +1,4 @@
-Through the Panoply Admin Panel, a user can able to make a new template.
+Through the Panoply Admin Panel, a user can manage the front-end view.
 
 
 ![Panoply Dashboard](https://github.com/DeligenceTechnologies/PanoplyCMS/blob/master/public/wiki/Home/panoply-1.png)
